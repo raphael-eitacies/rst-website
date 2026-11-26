@@ -16,6 +16,8 @@
       const point = path.getPointAtLength(pathLength * progress);
       root.style.setProperty('--journey-length', `${pathLength}`);
       root.style.setProperty('--journey-dash', `${pathLength * (1 - progress)}`);
+      rail.querySelector('.journey-dot-halo').setAttribute('cx', point.x);
+      rail.querySelector('.journey-dot-halo').setAttribute('cy', point.y);
       rail.querySelector('.journey-dot').setAttribute('cx', point.x);
       rail.querySelector('.journey-dot').setAttribute('cy', point.y);
       if (pageMap) {
