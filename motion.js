@@ -6,7 +6,7 @@
   const pageMap = document.querySelector('.page-map-background');
   if (pageMap) pageMap.style.height = `${root.scrollHeight}px`;
 
-  if (!reduceMotion && rail) {
+  if (rail) {
     let frameRequested = false;
     const updateJourney = () => {
       const scrollable = root.scrollHeight - window.innerHeight;
@@ -16,10 +16,7 @@
       const point = path.getPointAtLength(pathLength * progress);
       root.style.setProperty('--journey-length', `${pathLength}`);
       root.style.setProperty('--journey-dash', `${pathLength * (1 - progress)}`);
-      rail.querySelector('.journey-dot-halo').setAttribute('cx', point.x);
-      rail.querySelector('.journey-dot-halo').setAttribute('cy', point.y);
-      rail.querySelector('.journey-dot').setAttribute('cx', point.x);
-      rail.querySelector('.journey-dot').setAttribute('cy', point.y);
+      rail.querySelector('.journey-marker').setAttribute('transform', `translate(${point.x} ${point.y})`);
       if (pageMap) {
         const pageRoute = pageMap.querySelector('.page-route-progress');
         const routeLength = pageRoute.getTotalLength();
@@ -27,7 +24,7 @@
         pageMap.style.height = `${root.scrollHeight}px`;
         root.style.setProperty('--page-route-length', `${routeLength}`);
         root.style.setProperty('--page-route-dash', `${routeLength * (1 - progress)}`);
-        root.style.setProperty('--page-map-drift', `${-progress * 90}px`);
+        root.style.setProperty('--page-map-drift', `${reduceMotion ? 0 : -progress * 90}px`);
         pageMap.querySelector('.page-route-dot').setAttribute('cx', routePoint.x);
         pageMap.querySelector('.page-route-dot').setAttribute('cy', routePoint.y);
       }

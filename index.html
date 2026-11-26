@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#f5f5ef" />
     <meta name="description" content="RideShareTribe is a private trip companion for solo travelers and groups. Stay connected during the trip and keep the moments that matter." />
     <title>RideShareTribe — Stay together out there</title>
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=3" />
   </head>
   <body>
     <svg class="page-map-background" viewBox="0 0 1440 1650" preserveAspectRatio="none" aria-hidden="true">
@@ -39,8 +39,11 @@
         <circle class="journey-stop" cx="15" cy="7" r="3" />
         <circle class="journey-stop" cx="15" cy="55" r="3" />
         <circle class="journey-stop" cx="15" cy="109" r="3" />
-        <circle class="journey-dot-halo" cx="15" cy="7" r="9" />
-        <circle class="journey-dot" cx="15" cy="7" r="6" />
+        <g class="journey-marker" transform="translate(15 7)">
+          <circle class="journey-dot-halo" cx="0" cy="0" r="13" />
+          <circle class="journey-dot" cx="0" cy="0" r="10" />
+          <path class="journey-marker-arrow" d="M0-6 4 4 0 2-4 4Z" />
+        </g>
       </svg>
     </div>
 
@@ -311,6 +314,6 @@
       <p>Stay together out there.</p>
       <span class="footer-note">An early product concept. Not an emergency or navigation service.</span>
     </footer>
-    <script src="motion.js" defer></script>
+    <script src="motion.js?v=3" defer></script>
   </body>
 </html>
