@@ -21,12 +21,16 @@
         const pageRoute = pageMap.querySelector('.page-route-progress');
         const routeLength = pageRoute.getTotalLength();
         const routePoint = pageRoute.getPointAtLength(routeLength * progress);
+        const markerRadius = Math.max(3, Math.min(40, 13 * 1440 / window.innerWidth));
         pageMap.style.height = `${root.scrollHeight}px`;
         root.style.setProperty('--page-route-length', `${routeLength}`);
         root.style.setProperty('--page-route-dash', `${routeLength * (1 - progress)}`);
         root.style.setProperty('--page-map-drift', `${reduceMotion ? 0 : -progress * 90}px`);
-        pageMap.querySelector('.page-route-dot').setAttribute('cx', routePoint.x);
-        pageMap.querySelector('.page-route-dot').setAttribute('cy', routePoint.y);
+        const backgroundMarker = pageMap.querySelector('.page-route-marker');
+        backgroundMarker.setAttribute('transform', `translate(${routePoint.x} ${routePoint.y})`);
+        backgroundMarker.querySelector('.page-route-halo').setAttribute('r', markerRadius + 9);
+        backgroundMarker.querySelector('.page-route-dot').setAttribute('r', markerRadius);
+        backgroundMarker.querySelector('.page-route-arrow').setAttribute('transform', `scale(${markerRadius / 14})`);
       }
       storyArt.forEach((art) => {
         const rect = art.getBoundingClientRect();
