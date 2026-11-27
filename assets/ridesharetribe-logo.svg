@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 130" role="img" aria-labelledby="title">
+  <title id="title">RideShareTribe — Explore places. Keep the memories.</title>
+  <defs><linearGradient id="field" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#174d3d"/><stop offset="1" stop-color="#087c75"/></linearGradient></defs>
+  <rect x="4" y="4" width="122" height="122" rx="36" fill="url(#field)"/>
+  <path d="M34 88c19-4 13-29 31-31s18-25 34-31m-20 0h21v20" fill="none" stroke="#fffdf7" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="37" cy="88" r="9" fill="#f0784c" stroke="#fffdf7" stroke-width="4"/>
+  <text x="155" y="68" fill="#183d46" font-family="Manrope,Arial,sans-serif" font-size="51" font-weight="800" letter-spacing="-2.8">RideShareTribe</text>
+  <text x="158" y="103" fill="#6e817f" font-family="Arial,sans-serif" font-size="19" font-weight="600" letter-spacing=".4">Explore places. Keep the memories.</text>
+</svg>

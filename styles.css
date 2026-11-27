@@ -265,3 +265,8 @@ h1, h2, h3 { font-family: var(--font-display); }
   .community-hero { min-height: 0; padding-block: 49px 35px; grid-template-columns: 1fr; gap: 23px; }.community-hero h1 { font-size: clamp(48px,13vw,68px); }.community-hero-copy { font-size: 15px; }.community-status-card { padding: 23px 20px 21px 60px; }.status-icon { top: 23px; left: 18px; }.community-current { grid-template-columns: 1fr; gap: 14px; padding-bottom: 55px; }.empty-feed-top { gap: 17px; padding-inline: 14px; font-size: 9px; }.empty-feed-body { min-height: 325px; padding: 29px 21px; }.empty-feed-body h2 { font-size: 22px; }.community-plans-card { padding: 20px; }.community-bottom { padding-bottom: 58px; }.community-bottom-card { padding: 29px 23px; border-radius: 19px; }.community-bottom-card h2 { font-size: 35px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; animation-delay: 0ms !important; } .scroll-reveal { opacity: 1; transform: none; } .explainer-toast { opacity: 1; transform: none; } }
+
+/* RideShareTribe route mark */
+.brand img.brand-mark { width: 42px; height: 42px; display: block; object-fit: contain; filter: drop-shadow(0 5px 9px rgba(22,61,50,.14)); }
+.footer-brand img.brand-mark { width: 34px; height: 34px; }
+@media (max-width: 760px) { .site-header img.brand-mark { width: 36px; height: 36px; } }
