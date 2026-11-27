@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#f5f5ef" />
     <meta name="description" content="RideShareTribe is a private trip companion for solo travelers and groups. Stay connected during the trip and keep the moments that matter." />
     <title>RideShareTribe — Stay together out there</title>
-    <link rel="stylesheet" href="styles.css?v=6" />
+    <link rel="stylesheet" href="styles.css?v=7" />
   </head>
   <body>
     <svg class="page-map-background" viewBox="0 0 1440 1500" preserveAspectRatio="none" aria-hidden="true">
@@ -59,7 +59,7 @@
           <h1>Stay together<br /><span>out there.</span></h1>
           <p class="hero-intro">A private trip companion for solo travelers and groups. Stay connected during the trip. Keep the moments that matter after.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#how-it-works">See how it works <span aria-hidden="true">↓</span></a>
+            <a class="button button-primary" href="#explainer">See how it works <span aria-hidden="true">↓</span></a>
             <a class="text-action" href="#early-days">We’re building the first version <span aria-hidden="true">↗</span></a>
           </div>
           <div class="hero-note"><span class="note-icon" aria-hidden="true">✳</span><span>Private by default. Sharing starts when you choose.</span></div>
@@ -132,6 +132,41 @@
             </article>
           </div>
           <p class="purpose-note"><span aria-hidden="true">✳</span> The aim: fewer “where are you?” messages and more time enjoying the journey.</p>
+        </div>
+      </section>
+
+      <section class="explainer-section" id="explainer" aria-labelledby="explainer-title">
+        <div class="section-wrap">
+          <div class="explainer-heading">
+            <div>
+              <p class="eyebrow">THE IDEA IN A FEW SECONDS</p>
+              <h2 id="explainer-title">One trip.<br /><span>Your people, in the picture.</span></h2>
+            </div>
+            <p>Make a plan, choose who can follow along, and keep the good parts together. Here’s the idea in motion.</p>
+          </div>
+          <div class="explainer-stage" role="img" aria-label="Animated illustration: a trip is created, friends join and share their locations, the group meets at a stop, and a trip memory is saved.">
+            <div class="explainer-stage-top"><span><i></i> A TRIP, STEP BY STEP</span><span class="explainer-loop">A little preview <b aria-hidden="true">↻</b></span></div>
+            <svg class="explainer-map" viewBox="0 0 1000 430" aria-hidden="true">
+              <path class="explainer-water" d="M730 0h270v430H807c-37-53-8-100-48-151s-51-103-29-156Z" />
+              <path class="explainer-park" d="M0 283c105-69 178-51 237-23s124 27 179-20 112-41 162 3 79 89 163 73 143 14 184 114H0Z" />
+              <path class="explainer-road" d="M-20 133c162 28 195 102 331 64s171-44 282 5 193 35 427-29" />
+              <path class="explainer-road road-b" d="M124 449c59-77 102-100 143-179s43-144 136-227" />
+              <path class="explainer-road road-c" d="M547-20c-26 103-11 153 58 204s106 68 145 162 92 95 168 119" />
+              <path class="explainer-route-shadow" d="M111 324c104-63 163 12 258-47s123-67 216-17 153 42 252-27" />
+              <path class="explainer-route" d="M111 324c104-63 163 12 258-47s123-67 216-17 153 42 252-27" />
+              <circle class="explainer-stop" cx="111" cy="324" r="10" />
+              <circle class="explainer-stop stop-end" cx="837" cy="233" r="10" />
+              <g class="explainer-rider rider-one"><circle r="22"/><text y="5">YOU</text><animateMotion dur="10s" repeatCount="indefinite" path="M111 324 C215 261 274 336 369 277 S492 210 585 260 S738 302 837 233"/></g>
+              <g class="explainer-rider rider-two"><circle r="17"/><text y="5">J</text><animateMotion dur="10s" begin="-2.4s" repeatCount="indefinite" path="M111 324 C215 261 274 336 369 277 S492 210 585 260 S738 302 837 233"/></g>
+              <g class="explainer-rider rider-three"><circle r="17"/><text y="5">M</text><animateMotion dur="10s" begin="-4.6s" repeatCount="indefinite" path="M111 324 C215 261 274 336 369 277 S492 210 585 260 S738 302 837 233"/></g>
+            </svg>
+            <div class="explainer-toast toast-plan"><span class="toast-icon">01</span><span><b>Trip created</b><small>Saturday coast run</small></span><i>✓</i></div>
+            <div class="explainer-toast toast-share"><span class="toast-icon toast-avatar">J</span><span><b>Your group is together</b><small>3 people sharing</small></span><i class="toast-live"></i></div>
+            <div class="explainer-toast toast-stop"><span class="toast-icon toast-pin">✦</span><span><b>Meet at the lookout</b><small>Stop added to the trip</small></span><i>↗</i></div>
+            <div class="explainer-label label-start">START</div><div class="explainer-label label-finish">MEET UP</div>
+            <div class="explainer-stage-bottom"><span><i></i> Plan together</span><b>→</b><span><i></i> Share by choice</span><b>→</b><span><i></i> Save the moments</span></div>
+          </div>
+          <p class="explainer-disclaimer">Illustrative animation of the product concept. Features are in development.</p>
         </div>
       </section>
 
@@ -349,6 +384,6 @@
       <p>Stay together out there.</p>
       <span class="footer-note">An early product concept. Not an emergency or navigation service.</span>
     </footer>
-    <script src="motion.js?v=6" defer></script>
+    <script src="motion.js?v=7" defer></script>
   </body>
 </html>
