@@ -266,7 +266,46 @@ h1, h2, h3 { font-family: var(--font-display); }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; animation-delay: 0ms !important; } .scroll-reveal { opacity: 1; transform: none; } .explainer-toast { opacity: 1; transform: none; } }
 
-/* RideShareTribe route mark */
+/* Route mark: the path represents shared journeys, with a destination pin. */
 .brand img.brand-mark { width: 42px; height: 42px; display: block; object-fit: contain; filter: drop-shadow(0 5px 9px rgba(22,61,50,.14)); }
 .footer-brand img.brand-mark { width: 34px; height: 34px; }
+.waitlist-section { padding-block: 26px 36px; }
+.waitlist-card { display: grid; grid-template-columns: 1fr 280px; gap: 44px; align-items: center; padding: 38px 44px; border: 1px solid rgba(23,63,59,.1); border-radius: 25px; background: rgba(255,253,247,.92); box-shadow: 0 18px 45px rgba(23,63,59,.07); }
+.waitlist-copy .eyebrow { margin-bottom: 13px; color: #d26c47; }
+.waitlist-copy h2 { max-width: 600px; margin: 0 0 12px; color: var(--ink); font-size: clamp(30px, 3.4vw, 43px); line-height: 1.08; letter-spacing: -.06em; }
+.waitlist-copy > p:not(.eyebrow) { max-width: 610px; margin: 0; color: #6e817f; font-size: 14px; line-height: 1.7; }
+.waitlist-copy .waitlist-status { margin-top: 16px !important; color: #536d60 !important; font-size: 11px !important; font-weight: 700; }
+.waitlist-status span { margin-right: 7px; color: #d47c45; font-size: 9px; }
+.waitlist-side { display: grid; justify-items: start; gap: 13px; padding: 23px; border-radius: 19px; background: linear-gradient(145deg,#e8f3dc,#d8eeeb 58%,#f8e4ca); color: #28594e; }
+.waitlist-route-icon { display: grid; width: 40px; height: 40px; place-items: center; border-radius: 13px; background: #fffefa; color: #d26c47; font-size: 23px; }
+.waitlist-side strong { font-family: var(--font-display); font-size: 16px; line-height: 1.35; }
+.waitlist-side small { color: #6e817f; font-size: 10px; }
+.waitlist-form { max-width: 620px; margin-top: 22px; }
+.waitlist-email-label { display: block; margin-bottom: 7px; color: var(--ink); font-size: 12px; font-weight: 750; }
+.waitlist-input-row { display: flex; gap: 9px; }
+.waitlist-input-row input[type="email"] { min-width: 0; flex: 1; min-height: 48px; padding: 0 15px; border: 1px solid #cfdcd2; border-radius: 13px; background: #fff; color: var(--ink); font: inherit; font-size: 13px; }
+.waitlist-input-row .button { min-height: 48px; white-space: nowrap; border: 0; cursor: pointer; }
+.waitlist-input-row .button:disabled, .waitlist-remove:disabled { cursor: wait; opacity: .58; }
+.waitlist-consent { display: flex; align-items: flex-start; gap: 9px; margin-top: 13px; color: #536d60; font-size: 11px; line-height: 1.55; cursor: pointer; }
+.waitlist-consent input { flex: 0 0 auto; margin: 2px 0 0; accent-color: #087c75; }
+.waitlist-privacy-copy { margin: 9px 0 0 !important; color: #74857a !important; font-size: 10px !important; }
+.waitlist-privacy-copy a { color: #17685e; font-weight: 700; }
+.waitlist-status { min-height: 17px; margin-top: 12px !important; color: #536d60 !important; font-size: 11px !important; }
+.waitlist-status[data-kind="error"] { color: #a33a2c !important; }
+.waitlist-status[data-kind="success"] { color: #17685e !important; font-weight: 700; }
+.waitlist-remove { margin-top: 7px; padding: 0; border: 0; background: transparent; color: #536d60; font: inherit; font-size: 11px; text-decoration: underline; cursor: pointer; }
+.waitlist-honeypot { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.privacy-document { width: min(100% - 48px, 820px); margin: 46px auto 90px; padding: clamp(26px,5vw,54px); border: 1px solid rgba(23,63,59,.1); border-radius: 27px; background: rgba(255,253,247,.95); box-shadow: 0 18px 45px rgba(23,63,59,.07); color: var(--ink); }
+.privacy-document > .eyebrow { color: #d26c47; }
+.privacy-document h1 { margin: 0 0 8px; font-size: clamp(38px,6vw,58px); line-height: 1.05; letter-spacing: -.065em; }
+.privacy-updated { margin: 0 0 25px; color: #74857a; font-size: 12px; }
+.privacy-notice-callout { margin-bottom: 29px; padding: 16px 19px; border-left: 3px solid #d47c45; border-radius: 0 12px 12px 0; background: #f7ead8; color: #536d60; font-size: 13px; line-height: 1.6; }
+.privacy-notice-callout strong { display: block; margin-bottom: 3px; color: var(--ink); }
+.privacy-document h2 { margin: 27px 0 8px; font-family: var(--font-display); font-size: 18px; letter-spacing: -.025em; }
+.privacy-document p:not(.eyebrow) { color: #62776c; font-size: 13px; line-height: 1.75; }
+.privacy-document a:not(.button) { color: #17685e; font-weight: 700; }
+.privacy-document-note { margin-top: 32px; padding-top: 18px; border-top: 1px solid #e1e8dc; font-size: 11px !important; }
+.privacy-back-link { margin-top: 8px; }
 @media (max-width: 760px) { .site-header img.brand-mark { width: 36px; height: 36px; } }
+@media (max-width: 680px) { .waitlist-section { padding-block: 10px 24px; }.waitlist-card { grid-template-columns: 1fr; gap: 20px; padding: 25px 22px; border-radius: 20px; }.waitlist-copy h2 { font-size: 32px; }.waitlist-copy > p:not(.eyebrow) { font-size: 12px; }.waitlist-input-row { flex-direction: column; }.waitlist-input-row .button { justify-content: center; }.waitlist-side { width: 100%; grid-template-columns: 40px 1fr; align-items: center; gap: 5px 12px; padding: 15px; }.waitlist-route-icon { grid-row: span 2; }.waitlist-side strong { font-size: 13px; }.waitlist-side small { font-size: 9px; } }
+@media (max-width: 680px) { .privacy-document { width: min(100% - 32px, 820px); margin-block: 26px 55px; padding: 25px 21px; border-radius: 20px; }.privacy-document h1 { font-size: 38px; }.privacy-document h2 { font-size: 16px; }.privacy-document p:not(.eyebrow) { font-size: 12px; } }

@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#f5f5ef" />
     <meta name="description" content="Explore new places with your people, stay connected on the way, and keep the memories from every trip together with RideShareTribe." />
     <title>RideShareTribe — Explore places. Keep the memories.</title>
-    <link rel="stylesheet" href="styles.css?v=12" />
+    <link rel="stylesheet" href="styles.css?v=13" />
   </head>
   <body>
     <svg class="page-map-background" viewBox="0 0 1440 1500" preserveAspectRatio="none" aria-hidden="true">
@@ -31,10 +31,10 @@
         <a href="#how-it-works">How it works</a>
         <a href="#app-preview">App preview</a>
         <a href="community.html">Community</a>
-        <a href="#built-on-trust">Privacy</a>
+        <a href="privacy.html">Privacy</a>
         <a href="#moments">Trip memories</a>
       </nav>
-      <a class="nav-cta" href="#early-days">Explore the idea <span aria-hidden="true">↗</span></a>
+      <a class="nav-cta" href="#waitlist">Join the waitlist <span aria-hidden="true">↗</span></a>
     </header>
 
     <div class="journey-rail" aria-hidden="true">
@@ -368,13 +368,43 @@
         </div>
       </section>
 
+      <section class="waitlist-section section-wrap" id="waitlist" aria-labelledby="waitlist-title">
+        <div class="waitlist-card">
+          <div class="waitlist-copy">
+            <p class="eyebrow">FOLLOW THE JOURNEY</p>
+            <h2 id="waitlist-title">Join the RideShareTribe waitlist.</h2>
+            <p>Get occasional updates as we build a better way to explore places, travel together, and keep the memories.</p>
+            <form class="waitlist-form" id="waitlist-form" novalidate>
+              <label class="waitlist-email-label" for="waitlist-email">Email address</label>
+              <div class="waitlist-input-row">
+                <input id="waitlist-email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@example.com" required />
+                <button class="button button-primary" type="submit">Join the waitlist <span aria-hidden="true">↗</span></button>
+              </div>
+              <label class="waitlist-consent" for="waitlist-consent">
+                <input id="waitlist-consent" name="consent" type="checkbox" required />
+                <span>Send me occasional RideShareTribe development and beta launch updates. I can withdraw my consent at any time.</span>
+              </label>
+              <p class="waitlist-privacy-copy">We’ll use your email only for these updates. Read the <a href="privacy.html">waitlist privacy notice</a>.</p>
+              <label class="waitlist-honeypot" aria-hidden="true">Leave this field empty<input name="website" type="text" tabindex="-1" autocomplete="off" /></label>
+              <button class="waitlist-remove" id="waitlist-remove" type="button" hidden>Remove my waitlist signup</button>
+              <p class="waitlist-status" id="waitlist-status" role="status" aria-live="polite">Signups are open. If the form does not work, contact us using the privacy notice.</p>
+            </form>
+          </div>
+          <div class="waitlist-side">
+            <span class="waitlist-route-icon" aria-hidden="true">↗</span>
+            <strong>Explore the world.<br />Keep every memory.</strong>
+            <small>Early product concept · App not live</small>
+          </div>
+        </div>
+      </section>
+
       <section class="section-wrap closing-section" id="early-days">
         <div class="closing-card">
           <div class="closing-mark" aria-hidden="true">RST</div>
           <span class="coming-soon-pill"><i></i> IPHONE APP · COMING SOON</span>
           <h2>RideShareTribe is<br />on the way.</h2>
           <p>We’re building a trip companion to help you explore places with your people and keep the memories you make. Beta access will follow when the core trip experience is ready.</p>
-          <a class="button button-dark" href="#top">Back to the top <span aria-hidden="true">↑</span></a>
+          <a class="button button-dark" href="#waitlist">Join the waitlist <span aria-hidden="true">↗</span></a>
           <span class="closing-spark spark-a" aria-hidden="true">✳</span>
           <span class="closing-spark spark-b" aria-hidden="true">✦</span>
         </div>
@@ -387,5 +417,6 @@
       <span class="footer-note">An early product concept. Not an emergency or navigation service.</span>
     </footer>
     <script src="motion.js?v=9" defer></script>
+    <script type="module" src="waitlist.js?v=1"></script>
   </body>
 </html>
