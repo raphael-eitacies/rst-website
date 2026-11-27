@@ -1,7 +1,7 @@
 (() => {
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const root = document.documentElement;
-  if (reduceMotion) document.querySelectorAll('.explainer-rider animateMotion').forEach((animation) => animation.remove());
+  if (reduceMotion) document.querySelectorAll('.explainer-rider animateMotion, .hero-route-rider animateMotion').forEach((animation) => animation.remove());
   const rail = document.querySelector('.journey-rail');
   const storyArt = document.querySelectorAll('.story-art');
   const pageMap = document.querySelector('.page-map-background');
