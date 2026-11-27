@@ -53,7 +53,7 @@
   if (reduceMotion || !('IntersectionObserver' in window)) return;
 
   const targets = document.querySelectorAll(
-    '.section-heading, .feature-card, .story-card, .phone-preview, .privacy-copy, .privacy-list > div, .community-copy, .community-art, .closing-card'
+    '.section-heading, .purpose-heading, .purpose-card, .purpose-note, .feature-card, .story-card, .phone-preview, .privacy-copy, .privacy-list > div, .community-copy, .community-art, .closing-card'
   );
   targets.forEach((element, index) => {
     element.classList.add('scroll-reveal');
