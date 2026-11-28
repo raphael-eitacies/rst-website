@@ -393,6 +393,8 @@ h1, h2, h3 { font-family: var(--font-display); }
 .photo-trip-footer { display: flex; flex-wrap: wrap; gap: 7px; padding-top: 12px; border-top: 1px solid #E6E4DA; }
 .photo-trip-footer span { display: inline-flex; align-items: center; gap: 5px; padding: 6px 8px; border-radius: 8px; color: #385A49; background: #E9F0E7; font-size: 8px; font-weight: 700; }
 .photo-trip-footer span:last-child { color: #85543F; background: #F5E8DD; }
+.photo-disclosure { display: flex; align-items: center; gap: 5px; margin: 10px 0 0; color: #68746D; font-size: 8px; font-weight: 600; letter-spacing: .02em; }
+.photo-disclosure span { color: #B96F52; font-size: 10px; }
 .trust-strip { position: relative; z-index: 1; }
 .trip-flow-heading { display: flex; align-items: end; justify-content: space-between; gap: 40px; margin-bottom: 38px; }
 .trip-flow-heading .eyebrow { color: #E4C998; }
