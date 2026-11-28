@@ -26,16 +26,16 @@ if (form) {
     consentInput.disabled = true;
     setStatus("Idea submissions are opening soon. Please check back shortly.");
   } else {
-    const [appSdk, appCheckSdk, authSdk, databaseSdk] = await Promise.all([
+    const [appSdk, appCheckSdk, authSdk, functionSdk] = await Promise.all([
       import("https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js"),
       import("https://www.gstatic.com/firebasejs/13.4.0/firebase-app-check.js"),
       import("https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js"),
-      import("https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js"),
+      import("https://www.gstatic.com/firebasejs/13.4.0/firebase-functions.js"),
     ]);
     const { initializeApp } = appSdk;
     const { initializeAppCheck, ReCaptchaEnterpriseProvider } = appCheckSdk;
     const { getAuth, onAuthStateChanged, signInAnonymously } = authSdk;
-    const { getDatabase, push, ref, serverTimestamp, set } = databaseSdk;
+    const { getFunctions, httpsCallable } = functionSdk;
 
     const app = initializeApp(firebaseConfig);
     initializeAppCheck(app, {
@@ -43,7 +43,8 @@ if (form) {
       isTokenAutoRefreshEnabled: true,
     });
     const auth = getAuth(app);
-    const database = getDatabase(app);
+    const functions = getFunctions(app, "asia-southeast1");
+    const submitFeatureIdea = httpsCallable(functions, "submitFeatureIdea");
     const authReady = new Promise((resolve) => {
       let unsubscribe = () => {};
       unsubscribe = onAuthStateChanged(auth, (user) => {
@@ -80,23 +81,22 @@ if (form) {
         if (!user) user = (await signInAnonymously(auth)).user;
         if (!user.isAnonymous) throw new Error("anonymous-auth-required");
 
-        const ideaRef = push(ref(database, "featureSuggestions/" + user.uid));
-        await set(ideaRef, {
+        await submitFeatureIdea({
           category: categoryInput.value,
           idea,
           consent: true,
-          submittedAt: serverTimestamp(),
-          schemaVersion: 1,
         });
         form.reset();
         characterCount.textContent = "0 / 800";
         setStatus("Thanks — your idea is in. We’ll review it as we shape the roadmap.", "success");
       } catch (error) {
         console.error("Feature idea submission failed:", error.code || error.message || "unknown");
-        if (error.code === "auth/operation-not-allowed") {
+        if (error.code === "functions/resource-exhausted") {
+          setStatus("You’ve reached the suggestion limit for now. Please try again later.", "error");
+        } else if (error.code === "auth/operation-not-allowed") {
           setStatus("Submissions are temporarily unavailable. Please check back soon.", "error");
-        } else if (error.code === "PERMISSION_DENIED" || error.code === "permission-denied") {
-          setStatus("We couldn't save your idea right now. Please try again later.", "error");
+        } else if (error.code === "functions/not-found" || error.code === "functions/unavailable" || error.code === "functions/failed-precondition") {
+          setStatus("Idea submissions are temporarily unavailable. Please check back soon.", "error");
         } else {
           setStatus("We couldn't send your idea. Check your connection and try again.", "error");
         }
