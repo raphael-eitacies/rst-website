@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#f3f0e8" />
     <meta name="description" content="Plan group rides, share your trip with your crew, and keep every stop and memory together with RideShareTribe." />
     <title>RideShareTribe — Plan together. Ride together.</title>
-    <link rel="stylesheet" href="styles.css?v=15" />
+    <link rel="stylesheet" href="styles.css?v=16" />
   </head>
   <body>
     <svg class="page-map-background" viewBox="0 0 1440 1500" preserveAspectRatio="none" aria-hidden="true">
@@ -29,7 +29,7 @@
       <nav class="main-nav" aria-label="Main navigation">
         <a href="#why-rst">Why RST</a>
         <a href="#how-it-works">How it works</a>
-        <a href="#app-preview">App preview</a>
+        <a href="#app-preview">The trip flow</a>
         <a href="community.html">Community</a>
         <a href="privacy.html">Privacy</a>
         <a href="#moments">Trip memories</a>
@@ -56,54 +56,34 @@
       <section class="hero section-wrap">
         <div class="hero-copy">
           <p class="eyebrow"><span class="eyebrow-dot"></span> RIDESHARETRIBE <span class="brand-short">· RST</span></p>
-          <h1>Plan together<br /><span>ride together.</span></h1>
-          <p class="hero-intro">Plan a destination with your group, share the route and stops, and stay connected along the way.</p>
+          <h1>Pick a place.<br /><span>Bring your people.</span></h1>
+          <p class="hero-intro">Set the destination, add the stops, and keep your whole group on the same trip—whether you drive, ride, or roam.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#explainer">Watch the trip in motion <span aria-hidden="true">↓</span></a>
+            <a class="button button-primary" href="#explainer">See how a trip comes together <span aria-hidden="true">↓</span></a>
             <a class="text-action" href="#early-days">We’re building the first version <span aria-hidden="true">↗</span></a>
           </div>
           <div class="hero-note"><span class="note-icon" aria-hidden="true">✳</span><span>Private by default. Sharing starts when you choose.</span></div>
         </div>
 
-        <div class="visual-wrap" aria-label="Concept illustration of a shared trip map">
-          <div class="visual-orbit orbit-one"></div>
-          <div class="visual-orbit orbit-two"></div>
-          <div class="map-card">
-            <div class="map-card-top"><span class="map-label"><i></i> TRIP PREVIEW</span><span class="map-avatar-stack"><b>J</b><b>M</b><b>A</b><span>+2</span></span></div>
-            <div class="map-illustration">
-              <svg class="map-drawing" viewBox="0 0 620 390" role="img" aria-label="Illustrated route connecting trip members">
-                <path class="water" d="M422 0h198v390H484c-15-46-11-77-27-119-13-35-37-63-34-105 4-48-15-78-1-166Z" />
-                <path class="park" d="M0 256c46-29 88-24 119-7 34 19 52 12 79-8 29-22 64-12 89 16s49 39 80 31 56 6 68 34 33 48 49 68H0Z" />
-                <path class="minor-road" d="M-10 109c78 17 96 64 153 62s95-43 151-20 79 52 127 53 86-22 143-8" />
-                <path class="minor-road" d="M25 356c38-57 84-94 120-147s45-109 105-134 106-20 148-60" />
-                <path class="minor-road" d="M27 77c49 42 73 70 78 111s-10 88 17 128 65 64 77 94" />
-                <path class="minor-road" d="M210 405c11-58 46-87 84-115s68-57 82-101 43-71 96-87" />
-                <path class="main-road" d="M-14 312c68-51 112-44 167-78s72-88 135-93 84 28 136 3 74-68 143-95" />
-                <path class="route-shadow" d="M71 275c43-25 76-13 112-39s46-62 94-67 69 25 106 7 49-52 100-68" />
-                <path class="route-line" d="M71 275c43-25 76-13 112-39s46-62 94-67 69 25 106 7 49-52 100-68" />
-                <circle class="route-stop" cx="71" cy="275" r="8" />
-                <circle class="route-stop end" cx="483" cy="108" r="8" />
-                <text class="map-town" x="49" y="244">START</text>
-                <text class="map-town" x="433" y="82">NEXT STOP</text>
-                <g class="hero-route-rider"><circle r="12"/><text y="3">RST</text><animateMotion dur="8s" repeatCount="indefinite" path="M71 275 C114 250 147 250 183 236 S229 174 277 169 S346 194 383 176 S432 124 483 108"/></g>
-              </svg>
-              <div class="map-pin pin-one"><span>J</span><i></i></div>
-              <div class="map-pin pin-two"><span>M</span></div>
-              <div class="map-pin pin-three"><span>A</span></div>
-              <div class="map-pin pin-you"><span>YOU</span></div>
-              <div class="map-chip"><i></i> 4 sharing · updated just now</div>
+        <div class="visual-wrap">
+          <div class="journey-photo-card">
+            <img class="journey-photo" src="assets/coastal-group-trip.jpg" alt="Friends sharing a coastal road trip, with both a car and motorcycle ready for the journey" fetchpriority="high" />
+            <div class="journey-photo-shade" aria-hidden="true"></div>
+            <div class="photo-topline"><span class="photo-live-dot"></span> GOOD PLANS. GOOD COMPANY.</div>
+            <div class="photo-crew-pill"><span class="crew-bubbles"><i>J</i><i>M</i><i>A</i><b>+2</b></span><span>Bring your whole crew</span></div>
+            <div class="photo-trip-card">
+              <div class="photo-trip-heading"><span>WEEKEND COAST RUN</span><b>3 STOPS</b></div>
+              <div class="photo-route-row"><span class="photo-route-start"></span><strong>San Francisco</strong><i></i><strong>Coast lookout</strong><span class="photo-route-end"></span></div>
+              <div class="photo-trip-footer"><span>Group chat ready</span><span>Safety updates on the map</span></div>
             </div>
-            <div class="map-card-bottom"><div><span class="bottom-label">YOUR GROUP</span><strong>All together, at a glance.</strong></div><span class="distance-badge">1.2 <small>mi</small></span></div>
           </div>
-            <div class="floating-card moment-float"><span class="moment-icon" aria-hidden="true">✦</span><span><b>Explore, then remember</b><small>Keep the good parts</small></span></div>
-          <span class="sunburst" aria-hidden="true">✳</span>
         </div>
       </section>
 
       <section class="trust-strip" aria-label="Product principles">
-        <div><span>01</span> Sharing by choice</div><i></i>
-        <div><span>02</span> A clearer view of the group</div><i></i>
-        <div><span>03</span> Moments worth keeping</div>
+        <div><span>01</span> Destinations and planned stops</div><i></i>
+        <div><span>02</span> One route. One group chat.</div><i></i>
+        <div><span>03</span> Quick safety updates</div>
       </section>
 
       <section class="purpose-section" id="why-rst" aria-labelledby="purpose-title">
@@ -111,28 +91,28 @@
           <div class="purpose-heading">
             <div>
               <p class="eyebrow">WHY RIDESHARETRIBE</p>
-              <h2 id="purpose-title">Explore new places.<br /><span>Keep every memory.</span></h2>
+              <h2 id="purpose-title">One shared trip.<br /><span>From start to story.</span></h2>
             </div>
-            <p>We’re building RideShareTribe to help you plan places to explore, stay connected with your group on the way, and keep the photos, stops, and stories from each trip together.</p>
+            <p>Create a group trip, plan the destination and stops, then keep the conversation and safety updates attached to the route. Afterward, revisit the people and places that made the trip yours.</p>
           </div>
           <div class="purpose-grid">
             <article class="purpose-card purpose-group">
-              <span class="purpose-index">01 <i>·</i> PLACES TO EXPLORE</span>
-              <h3>Choose the places</h3>
-              <p>Plan a journey around destinations and stops that interest you, then invite your people to come along.</p>
+              <span class="purpose-index">01 <i>·</i> BEFORE YOU GO</span>
+              <h3>Build the trip together</h3>
+              <p>Set the destination, add stops along the way, and invite your group into one shared plan.</p>
             </article>
             <article class="purpose-card purpose-solo">
-              <span class="purpose-index">02 <i>·</i> FOR SOLO TRIPS</span>
-              <h3>Stay connected on the way</h3>
-              <p>See the latest locations people choose to share and make it easier to meet up when plans change.</p>
+              <span class="purpose-index">02 <i>·</i> WHILE YOU TRAVEL</span>
+              <h3>Keep everyone in sync</h3>
+              <p>Use the trip map and group chat to follow the plan, regroup, or let the crew know you need a stop.</p>
             </article>
             <article class="purpose-card purpose-moments">
-              <span class="purpose-index">03 <i>·</i> FOR THE MEMORIES</span>
-              <h3>Keep every memory</h3>
-              <p>Save the places, photos, and highlights from each trip together, ready to revisit and share.</p>
+              <span class="purpose-index">03 <i>·</i> LOOK OUT FOR EACH OTHER</span>
+              <h3>Make safety visible</h3>
+              <p>Pin a crash, road hazard, or other report on the shared map so the group can see what was flagged.</p>
             </article>
           </div>
-          <p class="purpose-note"><span aria-hidden="true">✳</span> Explore more together. Spend less time coordinating and keep the memories you make.</p>
+          <p class="purpose-note"><span aria-hidden="true">✳</span> When the trip ends, keep its members, visited places, planned stops, and updates in your group history.</p>
         </div>
       </section>
 
@@ -192,8 +172,8 @@
           </article>
           <article class="feature-card feature-lilac" id="moments">
             <div class="feature-top"><span class="feature-number">03</span><span class="feature-symbol" aria-hidden="true">✦</span></div>
-            <h3>Make stops visible</h3>
-            <p>Mark planned stops and visited places. Group members can see safety reports pinned to the trip map.</p>
+            <h3>Quick stops & safety alerts</h3>
+            <p>Tap Need a stop, Regroup, or report a crash or road hazard. The update appears as a pin on the shared trip map.</p>
             <span class="feature-caption">STOPS & SAFETY</span>
           </article>
           <article class="feature-card feature-green">
@@ -312,12 +292,45 @@
 
       <section class="app-preview-section" id="app-preview" aria-labelledby="app-preview-title">
         <div class="section-wrap">
-          <div class="app-preview-heading section-heading">
-            <p class="eyebrow">THE BETA EXPERIENCE</p>
-            <h2 id="app-preview-title">A clearer way to<br /><span>ride together.</span></h2>
-            <p>Group trips, navigation, trip chat, and safety updates are taking shape in the app.</p>
+          <div class="trip-flow-heading">
+            <div>
+              <p class="eyebrow">ONE TRIP. YOUR WHOLE CREW.</p>
+              <h2 id="app-preview-title">From “let’s go”<br /><span>to “remember that?”</span></h2>
+            </div>
+            <p>Plan the route, keep the group connected, and know everyone can see the same stops and safety updates.</p>
           </div>
-          <p class="preview-disclaimer">App screenshots will be added here once you share them.</p>
+          <div class="trip-flow">
+            <svg class="trip-flow-line" viewBox="0 0 1000 78" preserveAspectRatio="none" aria-hidden="true"><path d="M15 52 C120 52 128 19 246 20 S374 65 500 46 622 17 750 30 880 55 985 18"/><circle cx="15" cy="52" r="7"/><circle cx="246" cy="20" r="7"/><circle cx="500" cy="46" r="7"/><circle cx="750" cy="30" r="7"/><circle cx="985" cy="18" r="7"/></svg>
+            <article class="flow-card flow-plan">
+              <span class="flow-step">01 <i>·</i> PLAN</span>
+              <div class="flow-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 41s14-13 14-24a14 14 0 1 0-28 0c0 11 14 24 14 24Z"/><circle cx="24" cy="17" r="5"/><path d="M8 38h32"/></svg></div>
+              <h3>Pick the destination</h3>
+              <p>Start a group trip, choose where you’re going, and add the stops worth making.</p>
+              <div class="flow-pills"><span>Destination</span><span>+ 3 stops</span></div>
+            </article>
+            <article class="flow-card flow-share">
+              <span class="flow-step">02 <i>·</i> SHARE</span>
+              <div class="flow-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="17" r="7"/><circle cx="33" cy="19" r="6"/><path d="M4 39c0-8 5-13 13-13s13 5 13 13M27 29c2-3 5-5 9-5 6 0 9 4 9 11v4"/></svg></div>
+              <h3>Bring your people in</h3>
+              <p>Invite the group, keep trip chat in one place, and share locations when you choose.</p>
+              <div class="flow-pills"><span>Group chat</span><span>Sharing by choice</span></div>
+            </article>
+            <article class="flow-card flow-live">
+              <span class="flow-step">03 <i>·</i> ON THE WAY</span>
+              <div class="flow-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 36c10-20 16-1 24-16 3-6 6-10 11-12"/><circle cx="7" cy="36" r="4"/><circle cx="42" cy="8" r="4"/><path d="M31 11h11v11"/></svg></div>
+              <h3>Stay in sync</h3>
+              <p>Ask to stop, regroup, or flag a hazard. The update appears on the shared trip map.</p>
+              <div class="flow-pills"><span>Need a stop</span><span>Report an issue</span></div>
+            </article>
+            <article class="flow-card flow-memory">
+              <span class="flow-step">04 <i>·</i> LOOK BACK</span>
+              <div class="flow-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="7" width="32" height="34" rx="5"/><path d="M15 16h18M15 23h18M15 30h11"/><path d="m31 32 3 3 6-7"/></svg></div>
+              <h3>Keep the trip story</h3>
+              <p>Revisit the members, route, places visited, planned stops, and safety notes together.</p>
+              <div class="flow-pills"><span>Trip history</span><span>Places visited</span></div>
+            </article>
+          </div>
+          <p class="flow-disclaimer">A preview of the experience we’re building. Trip sharing and safety tools are designed to support the group, not replace road awareness or emergency services.</p>
         </div>
       </section>
 
@@ -354,7 +367,7 @@
       <section class="section-wrap closing-section" id="early-days">
         <div class="closing-card">
           <div class="closing-mark" aria-hidden="true">RST</div>
-          <span class="coming-soon-pill"><i></i> IPHONE APP · COMING SOON</span>
+          <span class="coming-soon-pill"><i></i> MOBILE APP · IN DEVELOPMENT</span>
           <h2>RideShareTribe is<br />on the way.</h2>
           <p>We’re building a trip companion to help you explore places with your people and keep the memories you make. Beta access will follow when the core trip experience is ready.</p>
           <a class="button button-dark" href="#waitlist">Join the waitlist <span aria-hidden="true">↗</span></a>
