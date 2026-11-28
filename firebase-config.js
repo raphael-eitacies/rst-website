@@ -1,6 +1,7 @@
 // Firebase web configuration is public client configuration, not a server secret.
 // Restrict its API key to ridesharetribe.com and www.ridesharetribe.com in Google Cloud.
 export const waitlistEnabled = true;
+export const featureIdeasEnabled = true;
 // Public reCAPTCHA Enterprise site key for the RideShareTribe waitlist web app.
 export const appCheckSiteKey = "6LcY2zQuAAAAAD3wIFSZr2M_1gfHJXFAy2HL_PHo";
 

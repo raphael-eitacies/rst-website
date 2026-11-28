@@ -1,9 +1,15 @@
-# RideShareTribe website
+# RideShareTribe landing page
 
-This repository contains the public static site for ridesharetribe.com and is published from the `main` branch root using GitHub Pages.
+This is the public, static RideShareTribe marketing website deployed at ridesharetribe.com.
 
-The homepage introduces RideShareTribe as an early product concept, includes animated illustrations and clearly labeled app concept screens, and links to a transparent community page. It describes the beta focus: group rides, trip chat, visible stops and safety reports, and trip history.
+The page includes a full-page map route that moves with scrolling, a route-progress highlight, illustrated trip chapters, a future community vision, a section reserved for beta app screenshots, light scroll parallax, and scroll reveals. It respects the visitor's reduced-motion system preference.
 
-The waitlist stores an email, consent choice, and consent timestamp in Firebase Realtime Database. Anonymous Firebase Authentication and database rules protect each signup. Firebase App Check uses the Fraud Defense site key configured in `firebase-config.js`. The waitlist privacy notice is in `privacy.html`.
+To preview on the Mac, open `website/index.html` in a browser. For a local HTTP preview from the repository root, run:
 
-The illustrations are concepts, not live maps or trip data. Respect reduced-motion preferences in `motion.js` and `styles.css`.
+```sh
+python3 -m http.server 8000
+```
+
+Then visit `http://localhost:8000/website/`.
+
+The site includes a Firebase-backed waitlist and a Features page with an anonymous feature-idea form. Waitlist entries store an email and consent record; feature ideas store a selected category, idea text, consent, and timestamp. Both use Firebase Authentication, App Check, and Realtime Database rules. Feature suggestions are private to the project team and are not listed publicly. Before accepting suggestions, publish the project's complete `ios/database.rules.json` ruleset in Firebase Console. App screenshots will be added when supplied. Group trips, trip chat, trip history, and safety reports remain under active beta development.
