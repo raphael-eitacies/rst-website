@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#f3f0e8" />
     <meta name="description" content="How RideShareTribe handles waitlist signups and feature suggestions." />
     <title>Privacy Notice — RideShareTribe</title>
-    <link rel="stylesheet" href="styles.css?v=20" />
+    <link rel="stylesheet" href="styles.css?v=26" />
   </head>
   <body class="privacy-notice-page">
     <header class="site-header">
@@ -14,11 +14,12 @@
         <img class="brand-mark" src="assets/rst-mark.svg" alt="" width="44" height="44" />
         <span class="brand-copy"><span class="brand-name">RideShare<span>Tribe</span></span><span class="brand-tagline">Plan together. Ride together.</span></span>
       </a>
-      <nav class="main-nav" aria-label="Main navigation">
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
         <a href="features.html">Features</a>
         <a href="community.html">Community</a>
       </nav>
       <a class="nav-cta" href="index.html#waitlist">Join the waitlist <span aria-hidden="true">↗</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu"><span></span><span></span></button>
     </header>
 
     <main class="privacy-document">
@@ -62,5 +63,6 @@
       <a class="footer-privacy-link" href="privacy.html">Privacy</a>
       <span class="footer-note">An early product concept. Not an emergency or navigation service.</span>
     </footer>
+    <script src="motion.js?v=13" defer></script>
   </body>
 </html>

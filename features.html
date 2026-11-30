@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#f7f5ef" />
     <meta name="description" content="Explore the RideShareTribe trip-planning, shared map, group chat, safety, and trip-history features in development." />
     <title>Features — RideShareTribe</title>
-    <link rel="stylesheet" href="styles.css?v=20" />
+    <link rel="stylesheet" href="styles.css?v=26" />
   </head>
   <body class="features-page">
     <header class="site-header">
@@ -14,12 +14,13 @@
         <img class="brand-mark" src="assets/rst-mark.svg" alt="" width="44" height="44" />
         <span class="brand-copy"><span class="brand-name">RideShare<span>Tribe</span></span><span class="brand-tagline">Plan together. Ride together.</span></span>
       </a>
-      <nav class="main-nav" aria-label="Main navigation">
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
         <a href="features.html" aria-current="page">Features</a>
         <a href="index.html#how-it-works">How it works</a>
         <a href="community.html">Community</a>
       </nav>
       <a class="nav-cta" href="index.html#waitlist">Join the waitlist <span aria-hidden="true">↗</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu"><span></span><span></span></button>
     </header>
 
     <main id="top">
@@ -136,6 +137,25 @@
           </form>
         </div>
       </section>
+      <section class="platforms-section section-wrap" aria-labelledby="platforms-title">
+        <div class="platforms-card">
+          <div class="platforms-copy">
+            <p class="eyebrow">THE APP</p>
+            <h2 id="platforms-title">Coming soon<br /><span>to your phone.</span></h2>
+            <p>We’re building for iPhone first, with Android to follow.</p>
+          </div>
+          <ul class="platform-badges" aria-label="Planned app platforms">
+            <li class="platform-badge">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.6"/><path d="M10.2 5.2h3.6"/><circle cx="12" cy="18.4" r=".8"/></svg>
+              <span><small>In development</small><b>iPhone</b></span>
+            </li>
+            <li class="platform-badge">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8.5 5.3 5.8M17 8.5l1.7-2.7M5.5 10.5a6.5 6.5 0 0 1 13 0v6h-13zM8.5 17v2m7-2v2M5.5 12H3.8v4.5h1.7m13-4.5h1.7v4.5h-1.7"/><circle cx="9" cy="11.5" r=".7"/><circle cx="15" cy="11.5" r=".7"/></svg>
+              <span><small>Planned</small><b>Android</b></span>
+            </li>
+          </ul>
+        </div>
+      </section>
     </main>
 
     <footer class="site-footer section-wrap">
@@ -144,6 +164,7 @@
       <a class="footer-privacy-link" href="privacy.html">Privacy</a>
       <span class="footer-note">Features are in development. Not an emergency or navigation service.</span>
     </footer>
+    <script src="motion.js?v=13" defer></script>
     <script type="module" src="feature-ideas.js?v=1"></script>
   </body>
 </html>
