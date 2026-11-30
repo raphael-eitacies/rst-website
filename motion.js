@@ -107,6 +107,7 @@
     '.trip-flow-heading', '.flow-card', '.waitlist-card', '.closing-card', '.platforms-card',
     '.features-heading', '.feature-detail', '.idea-copy', '.idea-form',
     '.community-status-card', '.community-empty-feed', '.community-plans-card', '.community-bottom-card',
+    '.safety-heading', '.safety-card', '.faq-heading', '.faq-list details',
   ].join(','))];
   const targetSet = new Set(targets);
   targets.forEach((element) => {
